@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.ScrollPane?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.FlowPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.Region?>
+
+<!-- @IdTag("251210212115961") -->
+
+<BorderPane xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.kogut.vod_client.controller.VideoCatalogController">
+   <top>
+      <HBox prefHeight="60.0" prefWidth="200.0" spacing="10.0" BorderPane.alignment="CENTER_RIGHT">
+         <children>
+              <Label fx:id="welcomeLabel" minWidth="-Infinity" styleClass="welcome">
+               <HBox.margin>
+                  <Insets top="10.0" />
+               </HBox.margin>
+              </Label>
+            <TextField fx:id="searchBar" prefHeight="25.0" prefWidth="250.0">
+               <HBox.margin>
+                  <Insets left="40.0" top="20.0" />
+               </HBox.margin>
+            </TextField>
+            <Region prefHeight="60.0" prefWidth="131.0" HBox.hgrow="ALWAYS" />
+              <Button fx:id="loginButton" alignment="BASELINE_RIGHT" minWidth="-Infinity" onAction="#handleLoginButton" prefHeight="25.0" styleClass="login-button" text="Log in">
+               <HBox.margin>
+                  <Insets top="10.0" />
+               </HBox.margin></Button>
+         </children>
+         <padding>
+            <Insets left="20.0" right="20.0" />
+         </padding>
+      </HBox>
+   </top>
+   <center>
+      <ScrollPane fitToWidth="true" hbarPolicy="NEVER" prefHeight="200.0" prefWidth="200.0" BorderPane.alignment="CENTER">
+         <content>
+            <FlowPane fx:id="videoPane" hgap="10.0" prefHeight="200.0" prefWidth="200.0" vgap="20.0">
+               <padding>
+                  <Insets bottom="15.0" left="15.0" right="15.0" top="25.0" />
+               </padding>
+            </FlowPane>
+         </content></ScrollPane>
+   </center>
+</BorderPane>

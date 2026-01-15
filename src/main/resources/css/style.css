@@ -1,0 +1,134 @@
+/* @IdTag("260114180904813") */
+.root {
+    -fx-background-color: #1a1a1a;
+    -fx-font-family:"Tahoma";
+    -fx-text-fill: white;
+
+}
+
+/* TEXT FIELD */
+/* @IdTag("260114185322876") */
+.text-field {
+    -fx-background-color: #4d4d4d;
+    -fx-text-fill: white;
+}
+
+/* TEXT */
+/* @IdTag("260114185540694") */
+.label {
+    -fx-text-fill: white;
+}
+
+.welcome {
+    -fx-font-size: 24px;
+}
+
+.title {
+    -fx-text-fill: white;
+    -fx-font-size: 30px;
+    -fx-font-weight: bold;
+}
+
+.details {
+    -fx-font-size: 15px;
+}
+
+.similar {
+    -fx-cursor: hand
+
+}
+
+.similar:hover {
+    -fx-scale-x: 1.1;
+    -fx-scale-y: 1.1;
+    -fx-effect: dropshadow(three-pass-box, #666666, 10, 0, 0, 0);
+}
+
+/* VIDEO TILES*/
+/* @IdTag("260114200838428") */
+.video-tile {
+    -fx-padding: 8;
+}
+
+.video-tile:hover {
+    -fx-scale-x: 1.1;
+    -fx-scale-y: 1.1;
+
+    -fx-effect: dropshadow(three-pass-box, #666666, 10, 0, 0, 0);
+}
+
+/* SCROLL PANE */
+/* @IdTag("260114193950014") */
+
+.scroll-pane {
+    -fx-background-color: transparent;
+    -fx-background: #0d0d0d;
+}
+
+/* BUTTONS */
+/* @IdTag("260114201854303") */
+.button {
+    -fx-border-radius: 25px;
+    -fx-cursor: hand
+}
+
+.login-button {
+    -fx-background-color: #1a1a1a;
+    -fx-text-fill: white;
+    -fx-border-color: #666666;
+    -fx-font-size: 15px;
+    -fx-padding: 5 15 5 15;
+    -fx-min-width: 50px;
+}
+
+.actual-login-button {
+    -fx-background-color: white;
+    -fx-text-fill: black;
+    -fx-font-size: 15px;
+    -fx-padding: 5 15 5 15;
+    -fx-min-width: 50px;
+}
+
+.play-button {
+    -fx-background-color: white;
+    -fx-text-fill: black;
+
+    -fx-font-size: 18px;
+    -fx-padding: 10 25 10 25;
+    -fx-min-width: 100px;
+}
+
+.actual-play-button {
+    -fx-background-color: white;
+    -fx-text-fill: black;
+
+
+    -fx-font-size: 15px;
+    -fx-padding: 5 15 5 15;
+    -fx-min-width: 50px;
+}
+
+.back-button {
+    -fx-background-color: #1a1a1a;
+    -fx-text-fill: white;
+    -fx-border-color: #666666;
+
+    -fx-font-size: 15px;
+    -fx-padding: 5 15 5 15;
+    -fx-min-width: 50px;
+}
+
+/* MEDIA PLAYER */
+/* @IdTag("260114205629043") */
+
+.media-controls {
+    -fx-background-color: #1a1a1a;
+}
+
+.slider .track {
+    -fx-background-color: #333333;
+}
+
+.slider .thumb {
+    -fx-background-color: white;
+}
